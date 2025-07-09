@@ -1,5 +1,15 @@
 # Unpinned blobs from missi-user 15 AP3A.240905.015.A2 OS3.0.6.0.VNQMIXM release-keys unless noted
 
+# DRM - from opal-user 13 TP1A.220624.014 V816.0.4.0.TGLEUXM release-keys
+vendor/bin/hw/android.hardware.drm@1.4-service.widevine|ba534335eaa5cc473f0834315a47e15148895f17
+vendor/etc/init/android.hardware.drm@1.4-service.widevine.rc|992f63e9700da29099e0590858a6becaaadb2976
+vendor/etc/vintf/manifest/manifest_android.hardware.drm@1.4-service.widevine.xml|91d7c0996133556cb7f7c5d1b7e5d9e7f07b78b2
+vendor/lib64/liboemcrypto.so|df8c341c20ad7805bd1833b970afd0d9a4f10c47
+vendor/lib64/libtlcWidevineModularDrm.so|4e4648427d0598937994c225a7d9c5f3ef7caec0
+vendor/lib64/liburee_meta_drmkeyinstall.so|fe28df43b435306dc92f6f68510a34f27325b8cc
+vendor/lib64/libwvhidl.so|5c3b8efd2110469c1c3041776c1c9b936d643ade
+vendor/lib64/mediadrm/libwvdrmengine.so|2a34156c2fd096ddf1c89ffe1b79c2e8ec6a7577
+
 # Gatekeeper - from opal-user 13 TP1A.220624.014 V816.0.4.0.TGLEUXM release-keys
 vendor/lib64/hw/gatekeeper.beanpod.so|d6e1925aa38eda5e6efe3156bc60c0e183ad060c
 
