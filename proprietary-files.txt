@@ -1,5 +1,8 @@
 # Unpinned blobs from missi-user 15 AP3A.240905.015.A2 OS3.0.6.0.VNQMIXM release-keys unless noted
 
+# Gatekeeper - from opal-user 13 TP1A.220624.014 V816.0.4.0.TGLEUXM release-keys
+vendor/lib64/hw/gatekeeper.beanpod.so|d6e1925aa38eda5e6efe3156bc60c0e183ad060c
+
 # Keymaster - from opal-user 13 TP1A.220624.014 V816.0.4.0.TGLEUXM release-keys
 vendor/bin/bp_kmsetkey_ca|2f2c68e125f6ded12468c0ee4452021f19378351
 vendor/bin/hw/android.hardware.keymaster@4.1-service.beanpod|94a31690820632dc36d9daa48cc2920ca5b73210
