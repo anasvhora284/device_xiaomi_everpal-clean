@@ -9,6 +9,20 @@ vendor/bin/hw/android.hardware.keymaster@4.1-service.beanpod|94a31690820632dc36d
 vendor/etc/init/android.hardware.keymaster@4.1-service.beanpod.rc|3d16915806df3134f1d220c21ef56d7b9964dc31
 vendor/etc/init/microtrust.bp_kmsetkey_ca.rc|92ac6bb7e1ade85ed6a034649e6322dbfca6ad9a
 
+# NVRAM - from opal-user 13 TP1A.220624.014 V816.0.4.0.TGLEUXM release-keys
+vendor/bin/hw/vendor.mediatek.hardware.nvram@1.1-service|f92b083c721783e3cf68e786f7da92f4d452a3ca
+vendor/bin/nvram_daemon|b960fb2f724075dac34ac36a4051cd6492e45473
+vendor/etc/init/nvram_daemon.rc|02c739c622f871b7ec801755f64d063eee91ba77
+vendor/etc/init/vendor.mediatek.hardware.nvram@1.1-sevice.rc|328d76546b36b7f67f48dff0fad46a419188a7f7
+vendor/lib64/hw/vendor.mediatek.hardware.nvram@1.1-impl.so|1f8a01b5e9e023d29f942d551a1a4b3a075f0036
+vendor/lib64/libconnfem.so|3b7f010cd64821f4234690a371287a339c6e086e
+vendor/lib64/libcustom_nvram.so|3443604c5e03ecd9e406c218680a2dacf2606b5f
+vendor/lib64/libfile_op.so|b3cfca4626662dac3ad6028e4dc0e09a9f0676aa
+vendor/lib64/libnvram.so|fd958177d632625174dcc62546234616adeff474
+vendor/lib64/libnvram_sec.so|3ee043410acf6aaa228a7643fb585f4804b91143
+vendor/lib64/vendor.mediatek.hardware.nvram@1.0.so|be20c264d18686af2b9204d1672be8ebf497c86a
+vendor/lib64/vendor.mediatek.hardware.nvram@1.1.so|3f0ef32baf8937581dd1cc47c34bfd5a25b97afc
+
 # Trusted Execution Environment (TEE) - from opal-user 13 TP1A.220624.014 V816.0.4.0.TGLEUXM release-keys
 vendor/bin/teei_daemon|cd44257eb45282927de802d3eca2249ee4ec3e7a
 vendor/etc/init/microtrust.rc|a58db3f4109d1d0f0f7c8ed71a96d1fc3ac87e6a
