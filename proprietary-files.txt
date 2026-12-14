@@ -1,1 +1,7 @@
 # Unpinned blobs from missi-user 15 AP3A.240905.015.A2 OS3.0.6.0.VNQMIXM release-keys unless noted
+
+# Keymaster - from opal-user 13 TP1A.220624.014 V816.0.4.0.TGLEUXM release-keys
+vendor/bin/bp_kmsetkey_ca|2f2c68e125f6ded12468c0ee4452021f19378351
+vendor/bin/hw/android.hardware.keymaster@4.1-service.beanpod|94a31690820632dc36d9daa48cc2920ca5b73210
+vendor/etc/init/android.hardware.keymaster@4.1-service.beanpod.rc|3d16915806df3134f1d220c21ef56d7b9964dc31
+vendor/etc/init/microtrust.bp_kmsetkey_ca.rc|92ac6bb7e1ade85ed6a034649e6322dbfca6ad9a
