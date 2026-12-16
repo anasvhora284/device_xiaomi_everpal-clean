@@ -10,6 +10,15 @@ vendor/lib64/liburee_meta_drmkeyinstall.so|fe28df43b435306dc92f6f68510a34f27325b
 vendor/lib64/libwvhidl.so|5c3b8efd2110469c1c3041776c1c9b936d643ade
 vendor/lib64/mediadrm/libwvdrmengine.so|2a34156c2fd096ddf1c89ffe1b79c2e8ec6a7577
 
+# Fuelgauge
+vendor/bin/fuelgauged_nvram
+vendor/etc/init/fuelgauged_init.rc
+vendor/etc/init/fuelgauged_nvram_init.rc
+vendor/lib64/libfgauge_gm30.so
+
+# Fuelgauged - from motorola/lamu_g/lamu:15/VVTA35.51-158/9536e5:user/release-keys
+vendor/bin/fuelgauged|862119a2c11b364ed31f4e94818378e6753553de
+
 # Gatekeeper - from opal-user 13 TP1A.220624.014 V816.0.4.0.TGLEUXM release-keys
 vendor/lib64/hw/gatekeeper.beanpod.so|d6e1925aa38eda5e6efe3156bc60c0e183ad060c
 
