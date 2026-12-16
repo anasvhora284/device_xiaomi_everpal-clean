@@ -23,6 +23,11 @@ vendor/lib64/libnvram_sec.so|3ee043410acf6aaa228a7643fb585f4804b91143
 vendor/lib64/vendor.mediatek.hardware.nvram@1.0.so|be20c264d18686af2b9204d1672be8ebf497c86a
 vendor/lib64/vendor.mediatek.hardware.nvram@1.1.so|3f0ef32baf8937581dd1cc47c34bfd5a25b97afc
 
+# MMS
+vendor/lib64/vendor.mediatek.hardware.mms-V1-ndk.so
+vendor/bin/hw/vendor.mediatek.hardware.mms-service
+vendor/etc/init/vendor.mediatek.hardware.mms-service.rc
+
 # Trusted Execution Environment (TEE) - from opal-user 13 TP1A.220624.014 V816.0.4.0.TGLEUXM release-keys
 vendor/bin/teei_daemon|cd44257eb45282927de802d3eca2249ee4ec3e7a
 vendor/etc/init/microtrust.rc|a58db3f4109d1d0f0f7c8ed71a96d1fc3ac87e6a

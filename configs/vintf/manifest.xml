@@ -14,4 +14,8 @@
         <transport>hwbinder</transport>
         <fqname>@1.1::INvram/default</fqname>
     </hal>
+    <hal format="aidl">
+        <name>vendor.mediatek.hardware.mms</name>
+        <fqname>IMms/default</fqname>
+    </hal>
 </manifest>
