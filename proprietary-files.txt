@@ -28,6 +28,18 @@ vendor/lib64/vendor.mediatek.hardware.mms-V1-ndk.so
 vendor/bin/hw/vendor.mediatek.hardware.mms-service
 vendor/etc/init/vendor.mediatek.hardware.mms-service.rc
 
+# Touchscreen - from opal-user 13 TP1A.220624.014 V816.0.4.0.TGLEUXM release-keys
+vendor/etc/firmware/novatek_ts_ct_fw.bin:vendor/firmware/novatek_ts_ct_fw.bin|2c800385910422f6205a53b8da6f5192c881606b
+vendor/etc/firmware/novatek_ts_ct_mp.bin:vendor/firmware/novatek_ts_ct_mp.bin|a058c08d429c0929b69f96feb6e86b45dd473d35
+vendor/etc/firmware/novatek_ts_fw.bin:vendor/firmware/novatek_ts_fw.bin|74fc86527d9b5ffa1624ae463db2e10df3b0005b
+vendor/etc/firmware/novatek_ts_mp.bin:vendor/firmware/novatek_ts_mp.bin|07b94e59a522ab127cfab38e1f80347517f313cb
+
+# Touchscreen (Recovery) - from opal-user 13 TP1A.220624.014 V816.0.4.0.TGLEUXM release-keys
+vendor/etc/firmware/novatek_ts_ct_fw.bin:recovery/root/vendor/firmware/novatek_ts_ct_fw.bin|2c800385910422f6205a53b8da6f5192c881606b
+vendor/etc/firmware/novatek_ts_ct_mp.bin:recovery/root/vendor/firmware/novatek_ts_ct_mp.bin|a058c08d429c0929b69f96feb6e86b45dd473d35
+vendor/etc/firmware/novatek_ts_fw.bin:recovery/root/vendor/firmware/novatek_ts_fw.bin|74fc86527d9b5ffa1624ae463db2e10df3b0005b
+vendor/etc/firmware/novatek_ts_mp.bin:recovery/root/vendor/firmware/novatek_ts_mp.bin|07b94e59a522ab127cfab38e1f80347517f313cb
+
 # Trusted Execution Environment (TEE) - from opal-user 13 TP1A.220624.014 V816.0.4.0.TGLEUXM release-keys
 vendor/bin/teei_daemon|cd44257eb45282927de802d3eca2249ee4ec3e7a
 vendor/etc/init/microtrust.rc|a58db3f4109d1d0f0f7c8ed71a96d1fc3ac87e6a
