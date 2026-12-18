@@ -46,7 +46,13 @@ blob_fixups: blob_fixups_user_type = {
         .replace_needed('android.hardware.graphics.common-V4-ndk.so', 'android.hardware.graphics.common-V7-ndk.so'),
 
     'vendor/lib64/libaalservice.so': blob_fixup()
-        .replace_needed('android.hardware.sensors-V2-ndk.so', 'android.hardware.sensors-V3-ndk.so')
+        .replace_needed('android.hardware.sensors-V2-ndk.so', 'android.hardware.sensors-V3-ndk.so'),
+
+    ('vendor/lib64/libsilkybrightnesscore.so',
+     'vendor/lib64/hw/vendor.mediatek.hardware.pq_aidl-impl.so',
+     'vendor/lib64/hw/hwcomposer.mtk_common.so',
+     'vendor/lib64/libpqxmlparser.so'): blob_fixup()
+        .replace_needed('libtinyxml2.so', 'libtinyxml2-v34.so',)
 
 
 }  # fmt: skip
