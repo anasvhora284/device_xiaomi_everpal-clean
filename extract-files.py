@@ -52,14 +52,19 @@ blob_fixups: blob_fixups_user_type = {
      'vendor/lib64/hw/vendor.mediatek.hardware.pq_aidl-impl.so',
      'vendor/lib64/hw/hwcomposer.mtk_common.so',
      'vendor/lib64/libpqxmlparser.so'): blob_fixup()
-        .replace_needed('libtinyxml2.so', 'libtinyxml2-v34.so',)
+        .replace_needed('libtinyxml2.so', 'libtinyxml2-v34.so'),
 
+    'vendor/lib64/hw/hwcomposer.mtk_common.so': blob_fixup()
+        .add_needed('libprocessgroup_shim.so'),
 
+    'vendor/lib64/libteei_daemon_vfs.so': blob_fixup()
+        .add_needed('liblog.so'),
 }  # fmt: skip
 
 module = ExtractUtilsModule(
     'everpal',
     'xiaomi',
+    blob_fixups=blob_fixups,
     namespace_imports=namespace_imports,
 )
 
