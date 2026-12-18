@@ -5,6 +5,7 @@ vendor/bin/hw/android.hardware.drm@1.4-service.widevine|ba534335eaa5cc473f083431
 vendor/etc/init/android.hardware.drm@1.4-service.widevine.rc|992f63e9700da29099e0590858a6becaaadb2976
 vendor/etc/vintf/manifest/manifest_android.hardware.drm@1.4-service.widevine.xml|91d7c0996133556cb7f7c5d1b7e5d9e7f07b78b2
 vendor/lib64/liboemcrypto.so|df8c341c20ad7805bd1833b970afd0d9a4f10c47
+vendor/lib64/libprotobuf-cpp-lite-3.9.1.so|97a6580fd29c1b666883d1afc4b3341a15b5808c
 vendor/lib64/libtlcWidevineModularDrm.so|4e4648427d0598937994c225a7d9c5f3ef7caec0
 vendor/lib64/liburee_meta_drmkeyinstall.so|fe28df43b435306dc92f6f68510a34f27325b8cc
 vendor/lib64/libwvhidl.so|5c3b8efd2110469c1c3041776c1c9b936d643ade
@@ -59,6 +60,7 @@ vendor/lib64/libaal_cust.so
 vendor/lib64/libaal_key.so
 vendor/lib64/libaal_sec.so
 vendor/lib64/libaalservice.so
+vendor/lib64/libaedv.so
 vendor/lib64/libappgamepq.so
 vendor/lib64/libcomposer_ext.so
 vendor/lib64/libged.so
@@ -68,6 +70,7 @@ vendor/lib64/libgpudataproducer.so
 vendor/lib64/libgralloc_extra.so
 vendor/lib64/libgralloc_metadata.so
 vendor/lib64/libgralloctypes_mtk.so
+vendor/lib64/libgz_uree.so
 vendor/lib64/libion_mtk.so
 vendor/lib64/libion_ulit.so
 vendor/lib64/libladder.so
@@ -126,6 +129,7 @@ vendor/lib64/hw/vendor.mediatek.hardware.nvram@1.1-impl.so|1f8a01b5e9e023d29f942
 vendor/lib64/libconnfem.so|3b7f010cd64821f4234690a371287a339c6e086e
 vendor/lib64/libcustom_nvram.so|3443604c5e03ecd9e406c218680a2dacf2606b5f
 vendor/lib64/libfile_op.so|b3cfca4626662dac3ad6028e4dc0e09a9f0676aa
+vendor/lib64/libhwm.so|beb23d65d0ddbc859ed02d31d4f22e180f8dfe17
 vendor/lib64/libnvram.so|fd958177d632625174dcc62546234616adeff474
 vendor/lib64/libnvram_sec.so|3ee043410acf6aaa228a7643fb585f4804b91143
 vendor/lib64/vendor.mediatek.hardware.nvram@1.0.so|be20c264d18686af2b9204d1672be8ebf497c86a
