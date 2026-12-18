@@ -4,9 +4,26 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
+from extract_utils.file import File
+from extract_utils.fixups_blob import (
+    BlobFixupCtx,
+    blob_fixup,
+    blob_fixups_user_type,
+)
+from extract_utils.fixups_lib import (
+    lib_fixup_remove,
+    lib_fixups,
+    lib_fixups_user_type,
+)
 from extract_utils.main import (
     ExtractUtils,
     ExtractUtilsModule,
+)
+from extract_utils.tools import (
+    llvm_objdump_path,
+)
+from extract_utils.utils import (
+    run_cmd,
 )
 
 namespace_imports = [
@@ -14,6 +31,22 @@ namespace_imports = [
     'hardware/mediatek',
     'hardware/xiaomi',
 ]
+
+blob_fixups: blob_fixups_user_type = {
+    ('vendor/lib64/hw/mapper.mediatek.so',
+     'vendor/lib64/egl/libGLES_mali.so',
+     'vendor/bin/hw/android.hardware.graphics.allocator-V2-service-mediatek',
+     'vendor/lib64/hw/android.hardware.graphics.allocator-V2-mediatek.so',
+     'vendor/lib64/vendor.mediatek.hardware.pq_aidl-V4-ndk.so',
+     'vendor/lib64/vendor.mediatek.hardware.pq_aidl-V2-ndk.so',
+     'vendor/lib64/libgpud.so'): blob_fixup()
+        .replace_needed('android.hardware.graphics.common-V5-ndk.so', 'android.hardware.graphics.common-V7-ndk.so'),
+
+    'vendor/lib64/vendor.mediatek.hardware.pq_aidl-V7-ndk.so': blob_fixup()
+        .replace_needed('android.hardware.graphics.common-V4-ndk.so',
+        'android.hardware.graphics.common-V7-ndk.so')
+
+}  # fmt: skip
 
 module = ExtractUtilsModule(
     'everpal',
